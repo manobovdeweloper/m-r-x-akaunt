@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+coverage/
+npm-debug.log*
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.venv/
